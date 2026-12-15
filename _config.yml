@@ -1,0 +1,26 @@
+# ─────────────────────────────────────────────
+# 성연부동산 홈페이지 기본 설정
+# 도메인이 정해지면 url 한 줄만 바꾸면 사이트맵·메타태그에 자동 반영됩니다.
+# 예) url: "https://www.seongyeon.co.kr"   /   GitHub Pages 기본 주소: "https://아이디.github.io"
+# 저장소 이름으로 접속하는 경우(https://아이디.github.io/저장소이름)에는 baseurl 에 "/저장소이름" 입력
+# ─────────────────────────────────────────────
+# GitHub 계정 이름: seongyeon-suwon (2026-12-15 정함)
+#   저장소 이름을 seongyeon-suwon.github.io 로 만들면 아래 주소 그대로 사용하면 됩니다.
+url: "https://seongyeon-suwon.github.io"
+baseurl: ""
+
+lang: ko
+title: "성연부동산"
+description: "수원 장안구 영화동 지역 전문 공인중개사, 발로 뛰는 성연부동산. 수원 아파트·빌라 매매, 다가구·건물 통매매, 상가·사무실 임대, 원룸·투룸 상담."
+
+# 검색엔진 소유 확인 코드 (등록 시 받은 content 값만 붙여넣기)
+naver_site_verification: ""
+google_site_verification: ""
+
+markdown: kramdown
+exclude:
+  - 미리보기
+  - .jekyll-cache
+  - README.md
+  - Gemfile
+  - Gemfile.lock

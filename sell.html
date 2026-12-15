@@ -1,0 +1,44 @@
+---
+layout: page
+title: 집 내놓기
+permalink: /sell/
+breadcrumb: true
+eyebrow: For Owners
+heading: 집 내놓기, 전화 한 통이면 충분합니다
+lead: 매도·임대를 원하시는 집주인께서는 전화나 문자로 편하게 연락 주세요. 현장 확인부터 계약까지 성연부동산이 함께합니다.
+description: "수원 장안구 영화동 집 내놓기. 아파트·빌라·다가구·상가 매도와 전월세 임대 의뢰는 성연부동산에 전화로 상담하세요."
+---
+{%- assign o = site.data.office -%}
+<section class="section">
+  <div class="wrap grid grid-2" style="gap:56px">
+    <div>
+      <div class="section-head" style="margin-bottom:32px"><p class="eyebrow">진행 순서</p><h2>집 내놓기 절차</h2></div>
+      <ol class="steps">
+        <li><strong>전화·문자 상담</strong><span>매물 종류, 위치, 희망 가격과 일정을 알려 주세요.</span></li>
+        <li><strong>현장 방문 및 확인</strong><span>공인중개사가 직접 방문해 매물 상태를 확인합니다.</span></li>
+        <li><strong>시세 안내</strong><span>실거래가와 주변 거래 사례를 바탕으로 적정 가격을 함께 검토합니다.</span></li>
+        <li><strong>매물 홍보</strong><span>동의를 받은 뒤 네이버페이 부동산 등에 매물을 소개합니다.</span></li>
+        <li><strong>계약 및 잔금</strong><span>계약 조건 조율부터 잔금·인도까지 꼼꼼히 챙깁니다.</span></li>
+      </ol>
+    </div>
+    <div>
+      <div class="section-head" style="margin-bottom:32px"><p class="eyebrow">미리 준비하시면 좋아요</p><h2>상담 전 확인할 내용</h2></div>
+      <div class="card" style="padding:32px">
+        <ul style="margin:0;padding-left:1.2em;color:var(--ink-2)">
+          <li>매물 주소(동·호수)와 면적</li>
+          <li>희망 거래 방식: 매매 / 전세 / 월세</li>
+          <li>희망 가격 또는 보증금·월세</li>
+          <li>입주(인도) 가능 시기</li>
+          <li>현재 임차인 거주 여부와 계약 기간</li>
+        </ul>
+        <p class="note" style="margin:24px 0 0">본 홈페이지는 개인정보를 수집하지 않습니다. 매물 의뢰는 전화 또는 문자로 직접 연락해 주세요.</p>
+      </div>
+      <div class="cta-actions" style="margin-top:28px">
+        <a class="btn btn-green" href="tel:{{ o.tel | remove: '-' }}">전화 {{ o.tel }}</a>
+        <a class="btn btn-ghost" href="tel:{{ o.mobile | remove: '-' }}">휴대전화 {{ o.mobile }}</a>
+        {% if o.sms != "" %}<a class="btn btn-ghost" href="sms:{{ o.sms | remove: '-' }}">문자 보내기</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% include cta.html title="매도·임대 의뢰, 지금 상담하세요" text="아파트, 빌라, 다가구, 상가 모두 상담 가능합니다." %}

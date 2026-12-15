@@ -1,0 +1,33 @@
+---
+layout: page
+title: 시세·실거래가
+permalink: /price/
+breadcrumb: true
+eyebrow: Market Price
+heading: 시세·실거래가 확인하기
+lead: 국토교통부 실거래가 공개시스템에서 수원 장안구 아파트·빌라·다가구·상가의 실제 거래 가격을 확인하실 수 있습니다.
+description: "수원 장안구, 영화동 아파트·빌라·다가구·상가 실거래가 확인 방법. 국토교통부 실거래가 공개시스템 바로가기와 성연부동산 시세 상담."
+---
+{%- assign o = site.data.office -%}
+{%- assign l = site.data.links -%}
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid-2">
+      {% include ext-link.html url=l.molit_rt label="국토교통부 실거래가 공개시스템" desc="아파트, 연립·다세대, 단독·다가구, 상업·업무용 부동산의 신고된 실거래가를 조회할 수 있습니다." %}
+      {% include ext-link.html url=l.naver_land label="네이버페이 부동산 시세" desc="현재 나와 있는 매물 호가와 단지별 정보를 확인할 수 있습니다." %}
+    </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap prose">
+    <h2 style="margin-top:0">실거래가 조회 방법</h2>
+    <ol>
+      <li>국토교통부 실거래가 공개시스템에 접속합니다.</li>
+      <li>부동산 유형(아파트, 연립/다세대, 단독/다가구, 상업/업무용 등)을 선택합니다.</li>
+      <li>지역을 <strong>경기도 &gt; 수원시 장안구 &gt; 영화동</strong>처럼 선택합니다.</li>
+      <li>기간과 단지(또는 건물)를 선택해 거래 가격을 확인합니다.</li>
+    </ol>
+    <p class="note">실거래가는 신고된 계약을 바탕으로 공개되므로 최근 거래는 반영까지 시간이 걸릴 수 있습니다. 같은 단지라도 층, 향, 수리 상태에 따라 가격이 달라질 수 있으니 정확한 시세는 성연부동산에 문의해 주세요.</p>
+  </div>
+</section>
+{% include cta.html title="정확한 시세가 궁금하신가요?" text="실거래가와 현장 상황을 함께 보고 안내해 드립니다." %}

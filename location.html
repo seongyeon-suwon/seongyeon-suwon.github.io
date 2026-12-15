@@ -1,0 +1,39 @@
+---
+layout: page
+title: 오시는 길
+permalink: /location/
+breadcrumb: true
+eyebrow: Location
+heading: 오시는 길
+lead: 수원 장안구 영화동 영복사거리 인근, 장안로에 있는 성연부동산으로 오세요.
+description: "성연부동산 오시는 길. 경기도 수원시 장안구 장안로 31, 1층 (영화동 422-33, 영복사거리 인근). 전화 031-225-1800."
+---
+{%- assign o = site.data.office -%}
+{%- assign l = site.data.links -%}
+{%- assign p = site.data.photos -%}
+<section class="section">
+  <div class="wrap grid grid-2" style="gap:56px;align-items:start">
+    <div>
+      <table class="info-table">
+        <tr><th>도로명 주소</th><td>{{ o.address_road }}</td></tr>
+        <tr><th>지번 주소</th><td>{{ o.address_jibun }}</td></tr>
+        {% if o.landmark != "" %}<tr><th>위치 안내</th><td>{{ o.landmark }}</td></tr>{% endif %}
+        <tr><th>전화</th><td><a href="tel:{{ o.tel | remove: '-' }}">{{ o.tel }}</a></td></tr>
+        <tr><th>휴대전화</th><td><a href="tel:{{ o.mobile | remove: '-' }}">{{ o.mobile }}</a></td></tr>
+        <tr><th>팩스</th><td>{{ o.fax }}</td></tr>
+        {% if o.business_hours != "" %}<tr><th>상담 시간</th><td>{{ o.business_hours }}</td></tr>{% endif %}
+      </table>
+      <div class="cta-actions" style="margin-top:28px">
+        {% if l.naver_place != "" %}<a class="btn btn-green" href="{{ l.naver_place }}" target="_blank" rel="noopener">네이버 플레이스</a>{% endif %}
+        {% if l.map_naver != "" %}<a class="btn btn-green" href="{{ l.map_naver }}" target="_blank" rel="noopener">네이버 지도에서 보기</a>{% endif %}
+        {% if l.map_kakao != "" %}<a class="btn btn-yellow" href="{{ l.map_kakao }}" target="_blank" rel="noopener">카카오맵에서 보기</a>{% endif %}
+      </div>
+      <p class="note" style="margin-top:28px">방문 전 전화 주시면 기다리지 않고 바로 상담받으실 수 있습니다.</p>
+    </div>
+    <div>
+      <div class="photo-slot">{% if p.office != "" %}<img src="{{ p.office | relative_url }}" alt="{{ p.office_alt }}" loading="lazy">{% else %}사무소 사진이 들어갈 자리입니다{% endif %}</div>
+      {% if p.business_card != "" %}<img class="biz-card" src="{{ p.business_card | relative_url }}" alt="{{ p.business_card_alt }}" loading="lazy" width="1200" height="676">{% endif %}
+    </div>
+  </div>
+</section>
+{% include cta.html %}
