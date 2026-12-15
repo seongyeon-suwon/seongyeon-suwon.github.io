@@ -1,0 +1,14 @@
+- title: 홈
+  url: /
+- title: 부동산 소개
+  url: /about/
+- title: 매물 보기
+  url: /listings/
+- title: 집 내놓기
+  url: /sell/
+- title: 지역 부동산 정보
+  url: /area/
+- title: 시세·실거래가
+  url: /price/
+- title: 오시는 길
+  url: /location/

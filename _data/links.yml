@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────
+# 외부 서비스 주소 (2026-12-15 대표님 제공)
+# 비워 둔 항목("")은 홈페이지에서 "준비 중"으로 표시되고 링크가 걸리지 않습니다.
+# 주소를 받으면 따옴표 안에 붙여넣기만 하면 됩니다.
+# ─────────────────────────────────────────────
+naver_land: "https://fin.land.naver.com/realtors/3EmQkurSB"   # 네이버페이 부동산 중개사무소(매물) 페이지 주소
+naver_blog: "https://blog.naver.com/yeon1939"   # 네이버 블로그 주소
+naver_place: "https://map.naver.com/p/entry/place/1506422138"   # 네이버 플레이스(지도) 주소
+youtube: "https://www.youtube.com/@성연의좋은집"   # 유튜브 채널 주소
+
+# 네이버페이 부동산 거래유형별 보기 (위 naver_land 주소 뒤에 붙는 값)
+naver_land_sale: "?articleTradeTypes=A1"      # 매매
+naver_land_jeonse: "?articleTradeTypes=B1"    # 전세
+naver_land_monthly: "?articleTradeTypes=B2"   # 월세
+
+# 국토교통부 실거래가 공개시스템 (공식 사이트)
+molit_rt: "https://rt.molit.go.kr/"
+
+# 지도 길찾기: 사무소 주소로 검색하는 링크입니다. 네이버 플레이스 주소가 생기면 그걸로 바꿔도 됩니다.
+map_naver: "https://map.naver.com/p/search/%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%9E%A5%EC%95%88%EA%B5%AC%20%EC%9E%A5%EC%95%88%EB%A1%9C%2031"
+map_kakao: "https://map.kakao.com/?q=%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%9E%A5%EC%95%88%EA%B5%AC%20%EC%9E%A5%EC%95%88%EB%A1%9C%2031"
