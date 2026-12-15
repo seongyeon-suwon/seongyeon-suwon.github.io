@@ -1,0 +1,6 @@
+{%- comment -%} 사용법: {% include ext-link.html url=site.data.links.naver_blog label="네이버 블로그" desc="..." %} {%- endcomment -%}
+{%- if include.url and include.url != "" -%}
+<a class="svc" href="{{ include.url }}" target="_blank" rel="noopener"><strong>{{ include.label }}</strong><span>{{ include.desc }}</span><em>바로가기 ↗</em></a>
+{%- else -%}
+<div class="svc is-pending" aria-disabled="true"><strong>{{ include.label }}</strong><span>{{ include.desc }}</span><em>준비 중</em></div>
+{%- endif -%}

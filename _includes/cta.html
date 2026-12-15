@@ -1,0 +1,17 @@
+{%- assign o = site.data.office -%}
+<section class="cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <svg class="cta-leaf" viewBox="0 0 80 80" aria-hidden="true"><path d="M10 70C20 40 40 20 72 10M30 52c-8-2-14-8-16-16 8 0 14 6 16 16m10-14c-6-4-9-11-8-18 7 2 10 9 8 18m12-12c-3-5-3-12 1-17 4 5 3 12-1 17M26 58c6-6 14-7 21-4-6 6-14 7-21 4m14-14c7-4 15-3 21 2-7 4-15 3-21-2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div class="cta-text">
+        <h2>{{ include.title | default: "매수·매도, 전세·월세 상담은 성연부동산에" }}</h2>
+        <p>{{ include.text | default: "수원 장안구 영화동 현장을 직접 다니며 확인한 정보로 상담해 드립니다." }}</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-yellow" href="tel:{{ o.tel | remove: '-' }}">{% include icon.html name="phone" %} {{ o.tel }}</a>
+        <a class="btn btn-ghost-light" href="tel:{{ o.mobile | remove: '-' }}">휴대전화 {{ o.mobile }}</a>
+        {%- if o.sms != "" %}<a class="btn btn-ghost-light" href="sms:{{ o.sms | remove: '-' }}">문자 상담</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>

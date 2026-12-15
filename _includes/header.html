@@ -1,0 +1,32 @@
+{%- assign o = site.data.office -%}
+{%- assign l = site.data.links -%}
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <p>{% include icon.html name="leaf" %} 수원 장안구 영화동 지역 전문 공인중개사</p>
+    <ul>
+      {% if o.business_hours != "" %}<li>{{ o.business_hours }}</li>{% endif %}
+      <li><a href="tel:{{ o.tel | remove: '-' }}">{% include icon.html name="phone" %} {{ o.tel }}</a></li>
+      {% if l.naver_blog != "" %}<li><a href="{{ l.naver_blog }}" target="_blank" rel="noopener">블로그</a></li>{% endif %}
+      {% if l.youtube != "" %}<li><a href="{{ l.youtube }}" target="_blank" rel="noopener">유튜브</a></li>{% endif %}
+      {% if l.naver_place != "" %}<li><a href="{{ l.naver_place }}" target="_blank" rel="noopener">플레이스</a></li>{% endif %}
+    </ul>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ o.brand }} 홈">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 24 8l18 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="21" y="22" width="6" height="6" rx="1" fill="#f2c230"/><path d="M12 22v18h24V22" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>
+      <span class="logo-text"><strong>{{ o.brand }}</strong><small>{{ o.legal_name }}</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="gnb"><span></span><span></span><span></span><b class="sr">메뉴 열기</b></button>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <ul>
+        {%- for item in site.data.nav %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+      <a class="header-call" href="tel:{{ o.tel | remove: '-' }}">{% include icon.html name="phone" %} 상담 전화</a>
+    </nav>
+  </div>
+</header>

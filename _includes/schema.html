@@ -1,0 +1,55 @@
+{%- assign o = site.data.office -%}
+{%- assign l = site.data.links -%}
+{%- assign p = site.data.photos -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": {{ o.brand | jsonify }},
+  "alternateName": {{ o.legal_name | jsonify }},
+  {% if site.url != "" %}"url": {{ "/" | absolute_url | jsonify }},
+  "@id": {{ "/#office" | absolute_url | jsonify }},{% endif %}
+  {% if p.office != "" %}"image": {{ p.office | absolute_url | jsonify }},{% elsif p.og_image != "" %}"image": {{ p.og_image | absolute_url | jsonify }},{% endif %}
+  "description": {{ site.description | jsonify }},
+  "telephone": {{ o.tel | jsonify }},
+  "faxNumber": {{ o.fax | jsonify }},
+  "founder": { "@type": "Person", "name": {{ o.ceo | jsonify }}, "jobTitle": {{ o.ceo_title | jsonify }} },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ o.address_street | jsonify }},
+    "addressLocality": {{ o.address_locality | jsonify }},
+    "addressRegion": {{ o.address_region | jsonify }},
+    {% if o.postal_code != "" %}"postalCode": {{ o.postal_code | jsonify }},{% endif %}
+    "addressCountry": "KR"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "수원시" },
+    { "@type": "AdministrativeArea", "name": "수원시 장안구" },
+    { "@type": "AdministrativeArea", "name": "영화동" }
+  ],
+  "knowsAbout": ["아파트 매매·전월세", "빌라·다세대주택 매매", "다가구·건물 통매매", "상가·사무실 임대", "원룸·투룸 임대"],
+  "contactPoint": [
+    { "@type": "ContactPoint", "telephone": {{ o.tel | jsonify }}, "contactType": "customer service", "areaServed": "KR", "availableLanguage": "Korean" },
+    { "@type": "ContactPoint", "telephone": {{ o.mobile | jsonify }}, "contactType": "sales", "areaServed": "KR", "availableLanguage": "Korean" }
+  ]
+  {%- assign same = "" | split: "" -%}
+  {%- if l.naver_place != "" %}{% assign same = same | push: l.naver_place %}{% endif -%}
+  {%- if l.naver_blog != "" %}{% assign same = same | push: l.naver_blog %}{% endif -%}
+  {%- if l.naver_land != "" %}{% assign same = same | push: l.naver_land %}{% endif -%}
+  {%- if l.youtube != "" %}{% assign same = same | push: l.youtube %}{% endif -%}
+  {%- if same.size > 0 %},
+  "sameAs": {{ same | jsonify }}{% endif %}
+}
+</script>
+{% if page.breadcrumb and site.url != "" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": {{ "/" | absolute_url | jsonify }} },
+    { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+  ]
+}
+</script>
+{%- endif %}

@@ -1,0 +1,46 @@
+{%- assign o = site.data.office -%}
+{%- assign l = site.data.links -%}
+<footer class="site-footer">
+  <svg class="footer-leaf" viewBox="0 0 120 160" aria-hidden="true"><path d="M60 158C58 110 70 60 100 10M62 120c-20-4-34-18-38-38 20 2 34 16 38 38m4-34c-16-8-24-24-22-42 16 6 24 22 22 42m10-28c-8-12-8-28 2-40 8 12 8 28-2 40M66 128c14-14 32-18 48-10-14 14-32 18-48 10m8-40c14-10 32-10 44 0-14 10-32 10-44 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <div class="wrap footer-cols">
+    <div class="footer-about">
+      <p class="footer-brand"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 24 8l18 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="21" y="22" width="6" height="6" rx="1" fill="#f2c230"/><path d="M12 22v18h24V22" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>{{ o.brand }}</p>
+      <p>수원 장안구 지역 전문 공인중개사<br>좋은 집, 좋은 인연. 성연이 함께하겠습니다.</p>
+    </div>
+    <div>
+      <p class="footer-h">바로가기</p>
+      <ul>{% for item in site.data.nav %}{% unless forloop.first %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endunless %}{% endfor %}</ul>
+    </div>
+    <div>
+      <p class="footer-h">온라인</p>
+      <ul>
+        {% if l.naver_land != "" %}<li><a href="{{ l.naver_land }}" target="_blank" rel="noopener">네이버페이 부동산</a></li>{% endif %}
+        {% if l.naver_blog != "" %}<li><a href="{{ l.naver_blog }}" target="_blank" rel="noopener">네이버 블로그</a></li>{% endif %}
+        {% if l.youtube != "" %}<li><a href="{{ l.youtube }}" target="_blank" rel="noopener">유튜브</a></li>{% endif %}
+        {% if l.naver_place != "" %}<li><a href="{{ l.naver_place }}" target="_blank" rel="noopener">네이버 플레이스</a></li>{% endif %}
+        {% if l.molit_rt != "" %}<li><a href="{{ l.molit_rt }}" target="_blank" rel="noopener">국토교통부 실거래가</a></li>{% endif %}
+      </ul>
+    </div>
+    <div>
+      <p class="footer-h">상담 문의</p>
+      <ul class="footer-contact">
+        <li>{% include icon.html name="phone" %}<a href="tel:{{ o.tel | remove: '-' }}">{{ o.tel }}</a></li>
+        <li>{% include icon.html name="phone" %}<a href="tel:{{ o.mobile | remove: '-' }}">{{ o.mobile }}</a></li>
+        <li>{% include icon.html name="pin" %}<span>{{ o.address_road }}<br>({{ o.address_jibun }})</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="legal-line" aria-label="중개사무소 표시사항">
+      <span>중개사무소 명칭: {{ o.legal_name }}</span>
+      <span>대표 공인중개사: {{ o.ceo }}</span>
+      <span>중개사무소 등록번호: {{ o.registration_no }}</span>
+      <span>소재지: {{ o.address_road }}</span>
+      <span>전화: {{ o.tel }}</span>
+      <span>팩스: {{ o.fax }}</span>
+    </p>
+    <p>본 홈페이지는 상담 신청서 등 개인정보를 수집하지 않습니다. 매물 정보는 네이버페이 부동산 등 외부 서비스에서 확인하실 수 있습니다.</p>
+    <p>© {{ site.time | date: "%Y" }} {{ o.legal_name }}. All rights reserved.</p>
+  </div>
+</footer>
+{% include mobile-bar.html %}
