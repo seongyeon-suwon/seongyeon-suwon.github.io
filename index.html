@@ -40,30 +40,6 @@ keywords: "수원 부동산, 수원 장안구 부동산, 영화동 부동산, �
   </div>
 </section>
 
-<section class="section welcome-sec">
-  <div class="wrap welcome">
-    <div class="welcome-media">
-      <img src="{% if p.ceo != '' %}{{ p.ceo | relative_url }}{% else %}{{ p.office | relative_url }}{% endif %}" alt="{% if p.ceo != '' %}{{ p.ceo_alt }}{% else %}{{ p.office_alt }}{% endif %}" loading="lazy">
-      <span class="round-badge">{% include icon.html name="leaf" %}<b>영화동</b>지역 전문</span>
-      <span class="dot-badge" aria-hidden="true"></span>
-    </div>
-    <div class="welcome-text">
-      <p class="eyebrow">{% include icon.html name="leaf" %} 대표 인사말</p>
-      <h2>좋은 집, 좋은 인연<br>성연이 함께하겠습니다</h2>
-      <p class="lead-text">집을 사고팔거나 빌리는 일은 생활의 큰 결정입니다. 수원 장안구 영화동에서 직접 발로 뛰며 확인한 정보로 정직하게 상담해 드리겠습니다.</p>
-      <ul class="points">
-        <li><span class="pi">{% include icon.html name="eye" %}</span><div><strong>발로 뛰는 현장 확인</strong><p>매물은 직접 방문해 상태와 주변 환경을 확인한 뒤 소개합니다.</p></div></li>
-        <li><span class="pi">{% include icon.html name="doc" %}</span><div><strong>정확한 서류 확인</strong><p>등기사항증명서, 건축물대장 등 공적 서류를 함께 보고 쉽게 설명합니다.</p></div></li>
-      </ul>
-      <p class="sign">{{ o.legal_name }} {{ o.ceo_title }} <strong>{{ o.ceo }}</strong></p>
-      <a class="dashed-box" href="{{ '/sell/' | relative_url }}">
-        <span class="pi">{% include icon.html name="key" %}</span>
-        <span><strong>집을 내놓으실 계획이신가요?</strong><small>매도·임대 의뢰 절차와 준비할 내용을 안내해 드립니다.</small><em>집 내놓기 안내 {% include icon.html name="arrow" %}</em></span>
-      </a>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap">
     <div class="section-head center">
@@ -125,6 +101,30 @@ keywords: "수원 부동산, 수원 장안구 부동산, 영화동 부동산, �
       <li>수원 부동산</li><li>수원 장안구 부동산</li><li>영화동 부동산</li><li>영화동 아파트</li><li>수원 빌라 매매</li><li>수원 다가구 매매</li><li>수원 상가 임대</li>
     </ul>
     <p style="margin-top:32px"><a class="btn btn-ghost" href="{{ '/area/' | relative_url }}">지역 부동산 정보 보기</a></p>
+  </div>
+</section>
+
+<section class="section welcome-sec">
+  <div class="wrap welcome">
+    <div class="welcome-media">
+      <img src="{% if p.ceo != '' %}{{ p.ceo | relative_url }}{% else %}{{ p.office | relative_url }}{% endif %}" alt="{% if p.ceo != '' %}{{ p.ceo_alt }}{% else %}{{ p.office_alt }}{% endif %}" loading="lazy">
+      <span class="round-badge">{% include icon.html name="leaf" %}<b>영화동</b>지역 전문</span>
+      <span class="dot-badge" aria-hidden="true"></span>
+    </div>
+    <div class="welcome-text">
+      <p class="eyebrow">{% include icon.html name="leaf" %} 대표 인사말</p>
+      <h2>좋은 집, 좋은 인연<br>성연이 함께하겠습니다</h2>
+      <p class="lead-text">집을 사고팔거나 빌리는 일은 생활의 큰 결정입니다. 수원 장안구 영화동에서 직접 발로 뛰며 확인한 정보로 정직하게 상담해 드리겠습니다.</p>
+      <ul class="points">
+        <li><span class="pi">{% include icon.html name="eye" %}</span><div><strong>발로 뛰는 현장 확인</strong><p>매물은 직접 방문해 상태와 주변 환경을 확인한 뒤 소개합니다.</p></div></li>
+        <li><span class="pi">{% include icon.html name="doc" %}</span><div><strong>정확한 서류 확인</strong><p>등기사항증명서, 건축물대장 등 공적 서류를 함께 보고 쉽게 설명합니다.</p></div></li>
+      </ul>
+      <p class="sign">{{ o.legal_name }} {{ o.ceo_title }} <strong>{{ o.ceo }}</strong></p>
+      <a class="dashed-box" href="{{ '/sell/' | relative_url }}">
+        <span class="pi">{% include icon.html name="key" %}</span>
+        <span><strong>집을 내놓으실 계획이신가요?</strong><small>매도·임대 의뢰 절차와 준비할 내용을 안내해 드립니다.</small><em>집 내놓기 안내 {% include icon.html name="arrow" %}</em></span>
+      </a>
+    </div>
   </div>
 </section>
 
