@@ -1,9 +1,9 @@
 {%- assign o = site.data.office -%}
 {%- assign l = site.data.links -%}
 <nav class="mobile-bar" aria-label="빠른 상담">
-  <a href="tel:{{ o.tel | remove: '-' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>전화 상담</a>
+  <a href="tel:{{ o.tel | remove: '-' }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>전화 상담</a>
   {%- if o.sms != "" %}
-  <a href="sms:{{ o.sms | remove: '-' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>문자 상담</a>
+  <a href="sms:{{ o.sms | remove: '-' }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>문자 상담</a>
   {%- endif %}
-  <a class="accent" href="{% if l.naver_land != '' %}{{ l.naver_land }}{% else %}{{ '/listings/' | relative_url }}{% endif %}"{% if l.naver_land != '' %} target="_blank" rel="noopener"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg>매물 보기</a>
+  <a class="accent" href="{% if l.naver_land != '' %}{{ l.naver_land }}{% else %}{{ '/listings/' | relative_url }}{% endif %}"{% if l.naver_land != '' %} target="_blank" rel="noopener"{% endif %}><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z" fill="currentColor"/></svg>매물 보기</a>
 </nav>

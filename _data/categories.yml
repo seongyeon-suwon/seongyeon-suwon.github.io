@@ -1,30 +1,30 @@
 # ─────────────────────────────────────────────
 # 주요 중개 분야 카드 (홈 화면)
 # image 에 사진 경로를 넣으면 카드 위쪽에 사진이 나옵니다. 비워 두면 아이콘이 나옵니다.
-# 예) image: "/assets/img/cat-apartment.jpg"   (가로 800px, 4:3 비율 권장)
+# 예) image: "/assets/img/cat-apartment.jpg"   (가로 800px, 16:10 비율 권장)
 # ─────────────────────────────────────────────
 - title: 아파트
   desc: 영화동 아파트를 비롯한 장안구 아파트 매매·전세·월세
   tag: 매매 · 전월세
   icon: apartment
-  image: ""
+  image: "/assets/img/cat-apartment.jpg"
 - title: 빌라·다세대주택
   desc: 수원 빌라 매매와 신축·구옥 다세대주택 거래
   tag: 매매 · 전월세
   icon: villa
-  image: ""
-- title: 다가구·건물 통매매
-  desc: 수원 다가구 매매, 상가주택·근린생활시설 건물 통매매
+  image: "/assets/img/cat-villa.jpg"
+- title: 단독·다가구·건물 통매매
+  desc: 수원 단독주택·다가구 매매, 상가주택·근린생활시설 건물 통매매
   tag: 수익형 매매
   icon: building
-  image: ""
+  image: "/assets/img/cat-house.jpg"
 - title: 상가·사무실
   desc: 수원 상가 임대, 사무실 임대 및 상가 매매
   tag: 임대 · 매매
   icon: store
-  image: ""
+  image: "/assets/img/cat-store.jpg"
 - title: 원룸·투룸
   desc: 직장인·학생을 위한 원룸·투룸 전세·월세
   tag: 전월세
   icon: room
-  image: ""
+  image: "/assets/img/cat-room.jpg"
