@@ -9,6 +9,7 @@
 hero: "/assets/img/hero-main.jpg"
 hero_alt: "성연부동산 김성연 대표 공인중개사"
 hero_position: "90% center"   # 사진에서 잘 보여야 할 위치 (가로% 세로). 인물이 오른쪽에 있으면 70% 정도
+hero_position_mobile: "46% center"   # 스마트폰에서 사진 위치 (가로% 세로). 글자가 왼쪽에 겹치므로 인물 얼굴이 화면 오른쪽에 오도록 조정
 hero_credit: ""       # 사진 출처 표기가 필요하면 입력 (예: "사진: 한국관광공사")
 
 # 대표 공인중개사 사진 (부동산 소개, 홈 화면 인사말)
